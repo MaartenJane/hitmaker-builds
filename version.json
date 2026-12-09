@@ -1,15 +1,15 @@
 {
-    "build":  2,
-    "name":  "0.1.2",
+    "build":  3,
+    "name":  "0.1.3",
     "app_min":  1,
-    "pck_groesse":  20023064,
+    "pck_groesse":  20031992,
     "teile":  [
                   {
                       "datei":  "teil-1.bin",
-                      "groesse":  20023116,
-                      "roh":  20023064
+                      "groesse":  20032044,
+                      "roh":  20031992
                   }
               ],
     "songs_anzahl":  208,
-    "zeit":  "2026-12-09T09:21:09"
+    "zeit":  "2026-12-09T09:24:55"
 }
